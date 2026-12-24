@@ -10,6 +10,14 @@
 
 A one-page A4 resume for senior economists and policy analysts with a PhD and many years of research and advisory work. Section titles hang in a narrow left column beside the content, and a list of policy notes and working papers sits right after the positions. Serif headings with a clean sans body in a dark sienna, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for senior economists and policy analysts with a PhD and many years of research and advisory work.
+
+## Keywords
+
+Thesis resume template, Thesis resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
